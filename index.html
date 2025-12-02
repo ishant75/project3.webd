@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Store</title>
+
+    <style>
+        
+        body {
+          font-family: Arial, sans-serif;
+          background: #f2f2f2;
+          margin: 0;
+          padding: 0;
+        }
+
+        .container {
+          width: 900px;
+          max-width: 100%;
+          margin: 20px auto;
+          background: white;
+          padding: 15px;
+          border: 1px solid #ddd;
+        }
+
+        header {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+        }
+
+        header h1 {
+          margin: 0;
+          font-size: 22px;
+        }
+
+        nav a {
+          margin-left: 10px;
+          text-decoration: none;
+          color: blue;
+        }
+
+        .products {
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap: 12px;
+          margin-top: 15px;
+        }
+
+        .card {
+          border: 1px solid #ccc;
+          padding: 10px;
+          background: white;
+        }
+
+        .img {
+          height: 100px;
+          background: #eee;
+          border: 1px dashed #aaa;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          margin-bottom: 8px;
+        }
+
+        .small {
+          font-size: 13px;
+          color: #555;
+        }
+
+
+        .price {
+          font-weight: bold;
+          margin-top: 5px;
+        }
+
+        .btn {
+          display: inline-block;
+          padding: 6px 10px;
+          background: blue;
+          color: white;
+          text-decoration: none;
+          font-size: 13px;
+          border-radius: 3px;
+          margin-top: 6px;
+        }
+
+        .btn-light {
+          background: #eee;
+          color: #333;
+          border: 1px solid #ccc;
+        }
+
+        .cart {
+          margin-top: 20px;
+          border-top: 2px solid #eee;
+          padding-top: 10px;
+        }
+
+        .cart .item {
+          display: none;
+          padding: 10px 0;
+          border-bottom: 1px solid #eee;
+        }
+
+        .cart .img {
+          height: 50px;
+          width: 50px;
+        }
+
+        .checkout {
+          margin-top: 20px;
+        }
+
+        .form-row {
+          margin-bottom: 10px;
+        }
+
+        label {
+          font-size: 13px;
+          margin-bottom: 3px;
+          display: block;
+        }
+
+        input[type=text],
+        input[type=email],
+        textarea {
+          width: 100%;
+          padding: 6px;
+          border: 1px solid #ccc;
+          border-radius: 3px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Suraj General Store</h1>
+        <hr>
+        <nav>
+            <a href="#products">Products</a>
+            <a href="#cart">Cart</a>
+            <a href="#checkout">Checkout</a>
+        </nav>
+    </header>
+
+    <!-- PRODUCTS -->
+    <h2 id="products">Products</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <div class="img">T-Shirt</div>
+            <p>Cool Cotton T-Shirt</p>
+            <p class="small">Blue, Size M</p>
+            <p class="price">₹499</p>
+            <label class="btn" for="p1">Add to Cart</label>
+        </div>
+
+        <div class="card">
+            <div class="img">Headphones</div>
+            <p>Wireless Headphones</p>
+            <p class="small">Battery 10hrs</p>
+            <p class="price">₹1299</p>
+            <label class="btn" for="p2">Add to Cart</label>
+        </div>
+
+        <div class="card">
+            <div class="img">Mug</div>
+            <p>Handmade Mug</p>
+            <p class="small">Ceramic Design</p>
+            <p class="price">₹599</p>
+            <label class="btn" for="p3">Add to Cart</label>
+        </div>
+
+    </div>
+
+    <div class="cart" id="cart">
+        <h2>Your Cart</h2>
+
+        <!-- Item 1 -->
+        <div class="item" id="item1">
+            <div class="img">T-Shirt</div>
+            <p>Cool Cotton T-Shirt - ₹499</p>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="item" id="item2">
+            <div class="img">Headphones</div>
+            <p>Wireless Headphones - ₹1299</p>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="item" id="item3">
+            <div class="img">Mug</div>
+            <p>Handmade Mug - ₹599</p>
+        </div>
+
+    </div>
+
+    <div class="checkout" id="checkout">
+        <h2>Checkout</h2>
+
+        <form>
+            <div class="form-row">
+                <label>Full Name</label>
+                <input type="text" placeholder="Your Name">
+            </div>
+
+            <div class="form-row">
+                <label>Email</label>
+                <input type="email" placeholder="example@mail.com">
+            </div>
+
+            <div class="form-row">
+                <label>Address</label>
+                <textarea placeholder="Enter your address"></textarea>
+            </div>
+
+            <button class="btn">Place Order</button>
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
